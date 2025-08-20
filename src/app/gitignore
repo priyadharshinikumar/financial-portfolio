@@ -1,0 +1,27 @@
+# Angular build outputs
+/dist
+/out-tsc
+
+# Runtime data
+/tmp
+/debug.log
+/npm-debug.log
+/yarn-error.log
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Node modules
+/node_modules
+
+# Environment files
+src/environments/environment.*.ts
+
+# Misc
+.DS_Store
+Thumbs.db

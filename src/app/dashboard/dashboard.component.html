@@ -1,0 +1,13 @@
+<h2 class="title">Portfolio Dashboard</h2>
+
+<div class="grid-container">
+  <div class="chart-box">
+    <h3>Performance Trend</h3>
+    <p-chart type="line" [data]="lineChartData" [options]="lineChartOptions"></p-chart>
+  </div>
+
+  <div class="chart-box">
+    <h3>Asset Allocation</h3>
+    <p-chart type="pie" [data]="pieChartData" [options]="pieChartOptions"></p-chart>
+  </div>
+</div>

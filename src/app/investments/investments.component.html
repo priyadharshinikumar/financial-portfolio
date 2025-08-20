@@ -1,0 +1,40 @@
+<h2 class="title">Add Investment</h2>
+<div *ngIf="submittedMessage" class="success-message">
+  {{ submittedMessage }}
+</div>
+
+<form [formGroup]="form" (ngSubmit)="onSubmit()" class="form-container">
+  <div class="form-group">
+    <label>Asset Type</label>
+    <input type="text" formControlName="assetType" class="input"/>
+    <div *ngIf="form.controls['assetType'].invalid && form.controls['assetType'].touched" class="error">
+      Asset type is required
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label>Quantity</label>
+    <input type="number" formControlName="quantity" class="input"/>
+    <div *ngIf="form.controls['quantity'].invalid && form.controls['quantity'].touched" class="error">
+      Quantity must be greater than 0
+    </div>
+  </div>
+
+
+  <div class="form-group">
+    <label>Price</label>
+    <input type="number" formControlName="price" class="input"/>
+    <div *ngIf="form.controls['price'].invalid && form.controls['price'].touched" class="error">
+      Price must be greater than 0
+    </div>
+  </div>
+
+  <div class="btn-group">
+    <button type="submit" [disabled]="form.invalid" class="submit-btn">
+      Add Investment
+    </button>
+    <button type="button" (click)="onReset()" class="reset-btn">
+      Reset
+    </button>
+  </div>
+</form>
